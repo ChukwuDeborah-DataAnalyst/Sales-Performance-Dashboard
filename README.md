@@ -26,11 +26,12 @@ Page 1: Displays key performance indicators (Total Revenue, Total Profit, and Ov
 Page 2: Highlights regional sales performance and revenue by product sub-category. A Year Slicer allows users to filter the dashboard dynamically.
 
 Key Insights & Recommendations
+
 1. Regional Performance
 Insight: The West region generated the highest revenue, while the South region recorded the lowest.
 Recommendation: Investigate factors driving the West region's success and apply similar strategies in the South. Review marketing efforts and operational performance in lower-performing regions.
+
 2. Product Performance
-   
 Insight: Phones and Chairs were the highest revenue-generating sub-categories, followed by Storage, Tables, and Binders.
 Recommendation: Maintain adequate inventory for high-performing products and explore promotional strategies to improve sales of lower-performing sub-categories.
 
